@@ -10,11 +10,11 @@ The Art of Designing Apps
 
 * Part 2: Tools and Materials
 
-    * [kun272705/Bash](https://github.com/kun272705/Bash)
-    * [kun272705/Java](https://github.com/kun272705/Java)
-    * [kun272705/JavaScript](https://github.com/kun272705/JavaScript)
-    * [kun272705/HTML](https://github.com/kun272705/HTML)
-    * [kun272705/CSS](https://github.com/kun272705/CSS)
+    * [kun272705/Summary-of-Bash](https://github.com/kun272705/Summary-of-Bash)
+    * [kun272705/Summary-of-Java](https://github.com/kun272705/Summary-of-Java)
+    * [kun272705/Summary-of-JavaScript](https://github.com/kun272705/Summary-of-JavaScript)
+    * [kun272705/Summary-of-HTML](https://github.com/kun272705/Summary-of-HTML)
+    * [kun272705/Summary-of-CSS](https://github.com/kun272705/Summary-of-CSS)
 
 * Part 3: Works
 
