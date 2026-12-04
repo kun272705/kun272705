@@ -19,8 +19,8 @@ The Art of Designing Apps
 * Part 3: Works
 
     * [kun272705/mypersonalcomputerdeploymentscript](https://github.com/kun272705/mypersonalcomputerdeploymentscript)
-    * [kun272705/mywebappserverdeploymentscript](https://github.com/kun272705/mywebappserverdeploymentscript)
-    * [kun272705/mywebappserverbuilder](https://github.com/kun272705/mywebappserverbuilder)
-    * [kun272705/mywebapphandlerbuilder](https://github.com/kun272705/mywebapphandlerbuilder)
+    * [kun272705/myappserverdeploymentscript](https://github.com/kun272705/myappserverdeploymentscript)
+    * [kun272705/myappserverbuilder](https://github.com/kun272705/myappserverbuilder)
+    * [kun272705/myapphandlerbuilder](https://github.com/kun272705/myapphandlerbuilder)
     * [kun272705/mypolyfillbuilder](https://github.com/kun272705/mypolyfillbuilder)
 
