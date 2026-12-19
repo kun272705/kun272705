@@ -23,5 +23,5 @@ The Art of Designing Apps
     * [kun272705/myoriginserverhandlerbuilder](https://github.com/kun272705/myoriginhandlerbuilder)
     * [kun272705/mypolyfillbuilder](https://github.com/kun272705/mypolyfillbuilder)
     * [kun272705/myl1serverdeploymentscript](https://github.com/kun272705/myl1serverdeploymentscript)
-    * [kun272705/myl0serverdeploymentscript](https://github.com/kun272705/myl0serverdeploymentscript)
+    * [kun272705/myliserverdeploymentscript](https://github.com/kun272705/myliserverdeploymentscript)
 
