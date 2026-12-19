@@ -1,0 +1,137 @@
+#!/bin/bash
+
+set -euo pipefail
+
+for src in src/pub/*.*; do
+
+	if [[ -f "${src}" ]]; then
+
+		printf "Building ${src}\n"
+
+		dst="${src/src/dst}"
+
+		mkdir -p dst/pub/
+
+		cp "${src}" "${dst}"
+
+	fi
+
+done
+
+for src in src/pub.lib.*/; do
+	
+	if [[ -d "${src}" ]]; then
+
+		printf "Building ${src}\n"
+
+		dst="${src/src/dst}"
+		dst="${dst//./\/}"
+
+		mkdir -p "${dst}"
+
+		cp -r -T "${src}" "${dst}"
+
+	fi
+
+done
+
+for src in src/pub.*/; do
+
+	if [[ -d "${src}" && ! "${src}" =~ ^src/pub.lib.*/$ ]]; then
+
+		printf "Building ${src}\n"
+
+		tmp="${src%\/}"
+
+		src="${src}${tmp##*.}"
+
+		dst="${tmp/src/dst}"
+		dst="${dst//./\/}"
+
+		mkdir -p "${dst%/*}/"
+
+		if [[ -f "${src%/*}/MyChannelHandler.java" ]]; then
+
+			javac "${src%/*}/MyChannelHandler.java" -cp "dst/lib/*" -d "${dst%/*}/" -Xlint
+
+		fi
+
+		if [[ -f "${src}.js" ]]; then
+
+			npx rolldown "${src}.js" -o "${dst}.combined.js" -f iife
+
+			npx swc "${dst}.combined.js" -o "${dst}.transpiled.js"
+
+			if [[ "${MODE:-development}" == production ]]; then
+
+				npx terser "${dst}.transpiled.js" -m -c -o "${dst}.js"
+
+			else
+
+				mv "${dst}.transpiled.js" "${dst}.js"
+
+			fi
+
+			rm "${dst}.combined.js"
+			rm -f "${dst}.transpiled.js"
+
+		fi
+
+		if [[ -f "${src}.html" ]]; then
+
+			if [[ "${MODE:-development}" == production ]]; then
+
+				npx ejs "${src}.html" -o "${dst}.html" -w
+
+			else
+
+				npx ejs "${src}.html" -o "${dst}.html"
+
+			fi
+
+		fi
+
+		if [[ -f "${src}.css" ]]; then
+
+			if [[ "${MODE:-development}" == production ]]; then
+
+				npx lightningcss "${src}.css" -o "${dst}.css" --bundle --browserslist --minify
+
+			else
+
+				npx lightningcss "${src}.css" -o "${dst}.css" --bundle --browserslist
+
+			fi
+
+		fi
+
+		if [[ -f "${src%/*}/MyChannelHandler.java" ]]; then
+
+			args=($(find "${dst%/*}/" -type f -name '*.class' -printf "-C ${dst%/*}/ %f\n"))
+
+			if [[ -d "${src%/*}/resources/" ]]; then
+
+				args+=(-C "${src%/*}/" resources/)
+
+			fi
+
+			if [[ -f "${dst}.html" ]]; then
+
+				args+=(-C "${dst%/*}/" "${dst##*/}.html")
+
+			fi
+
+			jar cf "${dst}.jar" "${args[@]}"
+
+			find "${dst%/*}/" -type f -name '*.class' -delete
+
+			rm -f "${dst}.html"
+
+		fi
+
+	fi
+
+done
+
+printf "Done\n"
+
