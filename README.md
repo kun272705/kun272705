@@ -22,5 +22,4 @@ The Art of Designing Apps
     * [kun272705/myoriginserverbuilder](https://github.com/kun272705/myoriginserverbuilder)
     * [kun272705/myoriginserverhandlerbuilder](https://github.com/kun272705/myoriginhandlerbuilder)
     * [kun272705/mypolyfillbuilder](https://github.com/kun272705/mypolyfillbuilder)
-    * [kun272705/myreverseproxydeploymentscript](https://github.com/kun272705/myreverseproxydeploymentscript)
 
