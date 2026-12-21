@@ -18,8 +18,8 @@ The Art of Designing Apps
 
 * Part 3: Works
 
-    * [kun272705/myoriginserverdeploymentscript](https://github.com/kun272705/myoriginserverdeploymentscript)
-    * [kun272705/myoriginserverbuilder](https://github.com/kun272705/myoriginserverbuilder)
-    * [kun272705/myoriginserverhandlerbuilder](https://github.com/kun272705/myoriginhandlerbuilder)
+    * [kun272705/myappserverdeploymentscript](https://github.com/kun272705/myappserverdeploymentscript)
+    * [kun272705/myappserverbuilder](https://github.com/kun272705/myappserverbuilder)
+    * [kun272705/myappserverhandlerbuilder](https://github.com/kun272705/myapphandlerbuilder)
     * [kun272705/mypolyfillbuilder](https://github.com/kun272705/mypolyfillbuilder)
 
