@@ -18,9 +18,9 @@ The Art of Designing Apps
 
 * Part 3: Works
 
-    * [kun272705/mymemserverdeploymentscript](https://github.com/kun272705/mymemserverdeploymentscript)
-    * [kun272705/mytblserverdeploymentscript](https://github.com/kun272705/mytblserverdeploymentscript)
-    * [kun272705/mybktserverdeploymentscript](https://github.com/kun272705/mybktserverdeploymentscript)
+    * [kun272705/mymemoryserverdeploymentscript](https://github.com/kun272705/mymemoryserverdeploymentscript)
+    * [kun272705/mytableserverdeploymentscript](https://github.com/kun272705/mytableserverdeploymentscript)
+    * [kun272705/mybucketserverdeploymentscript](https://github.com/kun272705/mybucketserverdeploymentscript)
     * [kun272705/myappserverdeploymentscript](https://github.com/kun272705/myappserverdeploymentscript)
     * [kun272705/myappserverbuilder](https://github.com/kun272705/myappserverbuilder)
     * [kun272705/myappserverhandlerbuilder](https://github.com/kun272705/myapphandlerbuilder)
