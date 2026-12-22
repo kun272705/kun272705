@@ -21,9 +21,9 @@ The Art of Designing Apps
     * [kun272705/mymemoryserverdeploymentscript](https://github.com/kun272705/mymemoryserverdeploymentscript)
     * [kun272705/mytableserverdeploymentscript](https://github.com/kun272705/mytableserverdeploymentscript)
     * [kun272705/mybucketserverdeploymentscript](https://github.com/kun272705/mybucketserverdeploymentscript)
-    * [kun272705/myappserverdeploymentscript](https://github.com/kun272705/myappserverdeploymentscript)
-    * [kun272705/myappserverbuilder](https://github.com/kun272705/myappserverbuilder)
-    * [kun272705/myappserverhandlerbuilder](https://github.com/kun272705/myapphandlerbuilder)
+    * [kun272705/myapplicationserverdeploymentscript](https://github.com/kun272705/myapplicationserverdeploymentscript)
+    * [kun272705/myapplicationserverbuilder](https://github.com/kun272705/myapplicationserverbuilder)
+    * [kun272705/myapplicationserverhandlerbuilder](https://github.com/kun272705/myapplicationhandlerbuilder)
     * [kun272705/mypolyfillbuilder](https://github.com/kun272705/mypolyfillbuilder)
     * [kun272705/myproxyserverdeploymentscript](https://github.com/kun272705/myproxyserverdeploymentscript)
 
