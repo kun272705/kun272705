@@ -20,9 +20,9 @@ The Art of Designing Apps
 
     * [kun272705/mystructureserverdeploymentscript](https://github.com/kun272705/mystructureserverdeploymentscript)
     * [kun272705/mytableserverdeploymentscript](https://github.com/kun272705/mytableserverdeploymentscript)
-    * [kun272705/mybucketserverdeploymentscript](https://github.com/kun272705/mybucketserverdeploymentscript)
     * [kun272705/mybucketaccesscontrollerdeploymentscript](https://github.com/kun272705/mybucketaccesscontrollerdeploymentscript)
     * [kun272705/mybucketaccesscontrollerbuilder](https://github.com/kun272705/mybucketaccesscontrollerbuilder)
+    * [kun272705/mybucketserverdeploymentscript](https://github.com/kun272705/mybucketserverdeploymentscript)
     * [kun272705/myapplicationserverdeploymentscript](https://github.com/kun272705/myapplicationserverdeploymentscript)
     * [kun272705/myapplicationserverbuilder](https://github.com/kun272705/myapplicationserverbuilder)
     * [kun272705/myapplicationserverhandlerbuilder](https://github.com/kun272705/myapplicationhandlerbuilder)
