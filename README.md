@@ -18,7 +18,7 @@ The Art of Designing Apps
 
 * Part 3: Works
 
-    * [kun272705/mypoolserverdeploymentscript](https://github.com/kun272705/mypoolserverdeploymentscript)
+    * [kun272705/myheapserverdeploymentscript](https://github.com/kun272705/myheapserverdeploymentscript)
     * [kun272705/mytableserverdeploymentscript](https://github.com/kun272705/mytableserverdeploymentscript)
     * [kun272705/myaccesscontrolserverdeploymentscript](https://github.com/kun272705/myaccesscontrolserverdeploymentscript)
     * [kun272705/myaccesscontrolserverbuilder](https://github.com/kun272705/myaccesscontrolserverbuilder)
