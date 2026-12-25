@@ -27,5 +27,5 @@ The Art of Designing Apps
     * [kun272705/myapplicationserverbuilder](https://github.com/kun272705/myapplicationserverbuilder)
     * [kun272705/myapplicationserverhandlerbuilder](https://github.com/kun272705/myapplicationhandlerbuilder)
     * [kun272705/mypolyfillbuilder](https://github.com/kun272705/mypolyfillbuilder)
-    * [kun272705/myreverseproxydeploymentscript](https://github.com/kun272705/myreverseproxydeploymentscript)
+    * [kun272705/myproxyserverdeploymentscript](https://github.com/kun272705/myproxyserverdeploymentscript)
 
