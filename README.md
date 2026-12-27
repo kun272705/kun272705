@@ -19,7 +19,7 @@ The Art of Designing Apps
 * Part 3: Works
 
     * [kun272705/myheapserverdeploymentscript](https://github.com/kun272705/myheapserverdeploymentscript)
-    * [kun272705/mytableserverdeploymentscript](https://github.com/kun272705/mytableserverdeploymentscript)
+    * [kun272705/mydatabaseserverdeploymentscript](https://github.com/kun272705/mydatabaseserverdeploymentscript)
     * [kun272705/mybucketserverdeploymentscript](https://github.com/kun272705/mybucketserverdeploymentscript)
     * [kun272705/mybucketserverbuilder](https://github.com/kun272705/mybucketserverbuilder)
     * [kun272705/myapplicationserverdeploymentscript](https://github.com/kun272705/myapplicationserverdeploymentscript)
